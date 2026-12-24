@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="AccountTransactionServices/AccountTransactionServices.csproj" />
+  <Project Path="Auth.Api/Auth.Api.csproj" />
+  <Project Path="ComplaintServices/ComplaintServices.csproj" />
+  <Project Path="CustomerServices/CustomerServices.csproj" />
+  <Project Path="Gateway/Gateway.csproj" />
+  <Project Path="ServiceRequestServices/ServiceRequestServices.csproj" />
+  <Project Path="Shared/Shared.csproj" />
+</Solution>
