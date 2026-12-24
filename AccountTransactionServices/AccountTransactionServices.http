@@ -1,6 +1,38 @@
 @AccountTransactionServices_HostAddress = http://localhost:5282
 
-GET {{AccountTransactionServices_HostAddress}}/weatherforecast/
+GET {{AccountTransactionServices_HostAddress}}/api/accounts
 Accept: application/json
+
+###
+
+GET {{AccountTransactionServices_HostAddress}}/api/accounts/customer/101
+Accept: application/json
+
+###
+
+GET {{AccountTransactionServices_HostAddress}}/api/accounts/1/summary
+Accept: application/json
+
+###
+
+GET {{AccountTransactionServices_HostAddress}}/api/transactions/account/1
+Accept: application/json
+
+###
+
+GET {{AccountTransactionServices_HostAddress}}/api/transactions/search?search=salary&page=1&pageSize=20
+Accept: application/json
+
+###
+
+POST {{AccountTransactionServices_HostAddress}}/api/transactions
+Content-Type: application/json
+
+{
+  "accountId": 1,
+  "transactionType": "Credit",
+  "amount": 2500,
+  "description": "Test deposit"
+}
 
 ###
